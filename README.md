@@ -103,6 +103,6 @@ Byłem również jednym z instruktorów podczas dwóch dwutygodniowych obozów l
 
 ### 🛡️ Certyfikaty i Kursy Specjalistyczne
 - **Kwalifikowany pracownik ochrony fizycznej (KPOF):** Europejski Instytut Kształcenia Zawodowego "GROM" (Ukończony).
-- ****Szkolenie Wykwalifikowanego Pracownika Zabezpieczenia Technicznego:** Europejski Instytut Kształcenia Zawodowego "GROM" (W trakcie).
+- **Szkolenie Wykwalifikowanego Pracownika Zabezpieczenia Technicznego:** Europejski Instytut Kształcenia Zawodowego "GROM" (W trakcie).
 
 </details>
