@@ -53,8 +53,8 @@ Served as an instructor for two weeklong technology summer camps (*Goalmine Summ
 ---
 
 ### 🛡️ Certifications & Specialized Training
-- **Personal and Property Security Officer Training (140h):** European Institute of Vocational Training "GROM" (*Europejski Instytut Kształcenia Zawodowego "GROM"*).
-- **Qualified Technical Security Officer Training:** European Institute of Vocational Training "GROM" (In Progress).
+- **Qualified Technical Security Officer Training:** European Institute of Vocational Training "GROM".
+- **Qualified Physical Security Officer**  European Institute of Vocational Training "GROM" (*Europejski Instytut Kształcenia Zawodowego "GROM"*).
 
 </details>
 
@@ -102,7 +102,7 @@ Byłem również jednym z instruktorów podczas dwóch dwutygodniowych obozów l
 ---
 
 ### 🛡️ Certyfikaty i Kursy Specjalistyczne
-- **Szkolenie Pracowników Ochrony Fizycznej Osób i Mienia (140h):** Europejski Instytut Kształcenia Zawodowego "GROM" (Ukończony).
-- **Szkolenie Wykwalifikowanego Pracownika Zabezpieczenia Technicznego:** Europejski Instytut Kształcenia Zawodowego "GROM" (W trakcie).
+- **Kwalifikowany pracownik ochrony fizycznej (KPOF):** Europejski Instytut Kształcenia Zawodowego "GROM" (Ukończony).
+- ****Szkolenie Wykwalifikowanego Pracownika Zabezpieczenia Technicznego:** Europejski Instytut Kształcenia Zawodowego "GROM" (W trakcie).
 
 </details>
